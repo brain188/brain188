@@ -1,12 +1,12 @@
 ## Hi, I'm Brain
 
-I am a Software Engineering student with a strong focus on Artificial Intelligence and Machine Learning, passionate about building intelligent, data-driven systems that solve real-world problems.
- 
-I have hands-on experience in Python, data analysis, and machine learning, working on end-to-end projects from data preprocessing to model deployment. Currently, I am developing a dynamic pricing system for a ride-sharing platform, applying predictive modeling, feature engineering, and system design principles.
- 
-I am particularly interested in scalable AI systems, including predictive models, recommendation systems, and real-time intelligent applications. I enjoy combining machine learning with software engineering to build solutions that are both effective and production-ready.
- 
-I am continuously learning and seeking opportunities to grow as an AI/ML Engineer while contributing to impactful, real-world solutions.
+I am an AI/ML Engineer passionate about building intelligent, data-driven systems that solve real-world problems. My work combines machine learning, data analysis, and software engineering to develop solutions from data processing and model development to deployment.
+
+I have hands-on experience building end-to-end ML pipelines, training and evaluating predictive models, and deploying ML-powered applications. My final-year project was an explainable clinical decision support system for predicting Type 2 diabetes and obesity risk using non-laboratory data. I developed a Kedro pipeline to benchmark five machine learning algorithms, with CatBoost achieving a ROC-AUC of 0.845, and integrated SHAP and LIME for model explainability, FastAPI for the backend, and React for the frontend. The application was containerized and deployed using Docker.
+
+My technical interests include predictive modeling, time-series analysis, scalable ML systems, and MLOps. I am also exploring quantitative finance, particularly the application of machine learning and statistical methods to financial time series, stock-return prediction, and market analysis. I am currently developing projects that allow me to deepen my understanding of financial markets while applying my machine learning skills to real-world financial data.
+
+I enjoy tackling challenging problems, experimenting with different approaches, and turning ideas into reliable, production-ready systems. I am continuously learning and looking for opportunities to contribute to impactful AI/ML projects while growing at the intersection of machine learning, software engineering, and quantitative finance.
 
 
 
